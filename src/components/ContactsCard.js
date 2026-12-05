@@ -13,10 +13,10 @@ export default function ContactsCard({ contacts }) {
             </header>
             <address className="flex flex-col mt-4">
                 <h2 className="text-gray-500">{contacts.contactDetailsTitle}</h2>
-                <p className="max-w-full leading-tight" title={email}>
+                {email && <p className="max-w-full leading-tight" title={email}>
                     <span className="block">{emailLocalPart}</span>
                     <span className="block truncate">@{emailDomainPart}</span>
-                </p>
+                </p>}
                 <p>{contacts.location}</p>
             </address>
             <div className="flex flex-col mt-4 w-fit">
