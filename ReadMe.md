@@ -5,7 +5,7 @@
 
 Website: https://jashan-nait.netlify.app/
 
-![Website Screenshot](./docs/images/screenshot.png)
+![Website Screenshot](./docs/images/deployed-portfolio.jpg)
 
 In this assignment, you will demonstrate your ability to
 
