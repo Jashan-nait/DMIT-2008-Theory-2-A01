@@ -1,6 +1,9 @@
 # Theory 2
 
-> Student Name: **YOUR_NAME**
+> Student Name: **Jashan Sharma**
+> GitHub: **[Jashan-nait](https://github.com/Jashan-nait)**
+
+Website: https://jashan-nait.netlify.app/
 
 ![Website Screenshot](./docs/images/screenshot.png)
 
